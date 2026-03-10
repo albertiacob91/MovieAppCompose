@@ -1,0 +1,85 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Movie App</string>
+
+    <!-- Top bar titles -->
+    <string name="title_home">Movie App</string>
+    <string name="title_favorites">Favorites</string>
+    <string name="title_recents">Recent searches</string>
+    <string name="title_releases">Releases</string>
+    <string name="title_details">Details</string>
+
+    <!-- Bottom bar labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_releases">Releases</string>
+    <string name="nav_favorites">Favorites</string>
+
+    <!-- Content descriptions (accessibility) -->
+    <string name="cd_home">Home</string>
+    <string name="cd_releases">Releases</string>
+    <string name="cd_favorites">Favorites</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_text">Clear text</string>
+    <string name="cd_close_search">Close search</string>
+    <string name="cd_recent_search">Recent search</string>
+    <string name="cd_movie_poster">Poster of the movie</string>
+    <string name="cd_prev">Previous</string>
+    <string name="cd_next">Next</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search…</string>
+
+    <!-- Dialog: clear history -->
+    <string name="dialog_clear_history_title">Clear history</string>
+    <string name="dialog_clear_history_message">Are you sure you want to delete all recent searches?</string>
+    <string name="dialog_clear">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Recents empty state -->
+    <string name="recents_empty_title">No searches yet</string>
+    <string name="recents_empty_subtitle">Tap the magnifying glass and type to start.</string>
+
+    <!-- Details / sections -->
+    <string name="section_cast">Main cast</string>
+    <string name="section_synopsis">Synopsis</string>
+    <string name="placeholder_no_poster">No\nposter</string>
+
+    <!-- Time ago -->
+    <string name="timeago_just_now">just now</string>
+    <plurals name="timeago_minutes">
+        <item quantity="one">%d minute ago</item>
+        <item quantity="other">%d minutes ago</item>
+    </plurals>
+    <plurals name="timeago_hours">
+        <item quantity="one">%d hour ago</item>
+        <item quantity="other">%d hours ago</item>
+    </plurals>
+    <!-- For “yesterday” we keep a special single-day string -->
+    <string name="timeago_yesterday">yesterday</string>
+    <plurals name="timeago_days">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <plurals name="timeago_weeks">
+        <item quantity="one">%d week ago</item>
+        <item quantity="other">%d weeks ago</item>
+    </plurals>
+
+    <!-- (Optional) Network/user messages (to migrate later from data layer) -->
+    <string name="err_network_unavailable">No connection. Check your network and try again.</string>
+    <string name="err_timeout">The request took too long. Please try again.</string>
+    <string name="err_ssl">Couldn’t establish a secure (SSL) connection.</string>
+    <string name="err_serialization">Error parsing the server response.</string>
+    <string name="err_http_400">Bad request (400).</string>
+    <string name="err_http_401">Unauthorized (401). Check your API key.</string>
+    <string name="err_http_403">Forbidden (403).</string>
+    <string name="err_http_404">Resource not found (404).</string>
+    <string name="err_http_405">Method not allowed (405).</string>
+    <string name="err_http_408">Request timeout (408).</string>
+    <string name="err_http_422">Unprocessable entity (422).</string>
+    <string name="err_http_429">Too many requests (429). Try again later.</string>
+    <string name="err_http_5xx">Server unavailable (%1$d).</string>
+    <string name="err_http_generic">HTTP error (%1$d).</string>
+    <string name="err_unknown">Unknown error.</string>
+</resources>

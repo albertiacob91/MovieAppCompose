@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Movie App</string>
+
+    <string name="title_home">Movie App</string>
+    <string name="title_favorites">Favoris</string>
+    <string name="title_recents">Recherches récentes</string>
+    <string name="title_releases">Sorties</string>
+    <string name="title_details">Détails</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_releases">Sorties</string>
+    <string name="nav_favorites">Favoris</string>
+
+    <string name="cd_home">Accueil</string>
+    <string name="cd_releases">Sorties</string>
+    <string name="cd_favorites">Favoris</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_search">Rechercher</string>
+    <string name="cd_clear_text">Effacer le texte</string>
+    <string name="cd_close_search">Fermer la recherche</string>
+    <string name="cd_recent_search">Recherche récente</string>
+    <string name="cd_movie_poster">Affiche du film</string>
+    <string name="cd_prev">Précédent</string>
+    <string name="cd_next">Suivant</string>
+
+    <string name="search_placeholder">Rechercher…</string>
+
+    <string name="dialog_clear_history_title">Effacer l’historique</string>
+    <string name="dialog_clear_history_message">Voulez-vous vraiment supprimer toutes les recherches récentes&#160;?</string>
+
+    <string name="dialog_clear">Supprimer</string>
+    <string name="dialog_cancel">Annuler</string>
+
+    <string name="recents_empty_title">Aucune recherche pour l’instant</string>
+    <string name="recents_empty_subtitle">Touchez la loupe et commencez à taper.</string>
+
+    <string name="section_cast">Distribution principale</string>
+    <string name="section_synopsis">Synopsis</string>
+    <string name="placeholder_no_poster">Pas d’affiche\n</string>
+
+    <string name="timeago_just_now">à l’instant</string>
+    <plurals name="timeago_minutes">
+        <item quantity="one">il y a %d minute</item>
+        <item quantity="other">il y a %d minutes</item>
+    </plurals>
+    <plurals name="timeago_hours">
+        <item quantity="one">il y a %d heure</item>
+        <item quantity="other">il y a %d heures</item>
+    </plurals>
+    <string name="timeago_yesterday">hier</string>
+    <plurals name="timeago_days">
+        <item quantity="one">il y a %d jour</item>
+        <item quantity="other">il y a %d jours</item>
+    </plurals>
+    <plurals name="timeago_weeks">
+        <item quantity="one">il y a %d semaine</item>
+        <item quantity="other">il y a %d semaines</item>
+    </plurals>
+
+    <!-- Messages d’erreur (optionnels) -->
+    <string name="err_network_unavailable">Pas de connexion. Vérifiez votre réseau et réessayez.</string>
+    <string name="err_timeout">La requête a pris trop de temps. Réessayez.</string>
+    <string name="err_ssl">Impossible d’établir une connexion sécurisée (SSL).</string>
+    <string name="err_serialization">Erreur lors de l’analyse de la réponse du serveur.</string>
+    <string name="err_http_400">Requête incorrecte (400).</string>
+    <string name="err_http_401">Non autorisé (401). Vérifiez votre clé API.</string>
+    <string name="err_http_403">Accès interdit (403).</string>
+    <string name="err_http_404">Ressource introuvable (404).</string>
+    <string name="err_http_405">Méthode non autorisée (405).</string>
+    <string name="err_http_408">Délai d’attente dépassé (408).</string>
+    <string name="err_http_422">Données non valides (422).</string>
+    <string name="err_http_429">Trop de requêtes (429). Réessayez plus tard.</string>
+    <string name="err_http_5xx">Serveur indisponible (%1$d).</string>
+    <string name="err_http_generic">Erreur HTTP (%1$d).</string>
+    <string name="err_unknown">Erreur inconnue.</string>
+</resources>

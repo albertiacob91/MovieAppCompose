@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Movie App</string>
+
+    <string name="title_home">Movie App</string>
+    <string name="title_favorites">Favoritos</string>
+    <string name="title_recents">Búsquedas recientes</string>
+    <string name="title_releases">Estrenos</string>
+    <string name="title_details">Detalles</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_releases">Estrenos</string>
+    <string name="nav_favorites">Favoritos</string>
+
+    <string name="cd_home">Inicio</string>
+    <string name="cd_releases">Estrenos</string>
+    <string name="cd_favorites">Favoritos</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_search">Buscar</string>
+    <string name="cd_clear_text">Limpiar texto</string>
+    <string name="cd_close_search">Cerrar búsqueda</string>
+    <string name="cd_recent_search">Búsqueda reciente</string>
+    <string name="cd_movie_poster">Póster de la película</string>
+    <string name="cd_prev">Anterior</string>
+    <string name="cd_next">Siguiente</string>
+
+    <string name="search_placeholder">Buscar…</string>
+
+    <string name="dialog_clear_history_title">Vaciar historial</string>
+    <string name="dialog_clear_history_message">¿Seguro que quieres borrar todas las búsquedas recientes?</string>
+    <string name="dialog_clear">Borrar</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <string name="recents_empty_title">Sin búsquedas todavía</string>
+    <string name="recents_empty_subtitle">Toca la lupa y escribe para empezar.</string>
+
+    <string name="section_cast">Reparto principal</string>
+    <string name="section_synopsis">Sinopsis</string>
+    <string name="placeholder_no_poster">Sin\ncarátula</string>
+
+    <string name="timeago_just_now">justo ahora</string>
+    <plurals name="timeago_minutes">
+        <item quantity="one">hace %d minuto</item>
+        <item quantity="other">hace %d minutos</item>
+    </plurals>
+    <plurals name="timeago_hours">
+        <item quantity="one">hace %d hora</item>
+        <item quantity="other">hace %d horas</item>
+    </plurals>
+    <string name="timeago_yesterday">ayer</string>
+    <plurals name="timeago_days">
+        <item quantity="one">hace %d día</item>
+        <item quantity="other">hace %d días</item>
+    </plurals>
+    <plurals name="timeago_weeks">
+        <item quantity="one">hace %d semana</item>
+        <item quantity="other">hace %d semanas</item>
+    </plurals>
+
+    <!-- Errores (opcional, para migrar desde data layer) -->
+    <string name="err_network_unavailable">Sin conexión. Revisa tu red e inténtalo de nuevo.</string>
+    <string name="err_timeout">La solicitud tardó demasiado. Inténtalo de nuevo.</string>
+    <string name="err_ssl">No se pudo establecer una conexión segura (SSL).</string>
+    <string name="err_serialization">Error al interpretar la respuesta del servidor.</string>
+    <string name="err_http_400">Petición incorrecta (400).</string>
+    <string name="err_http_401">No autorizado (401). Revisa tu API key.</string>
+    <string name="err_http_403">Acceso prohibido (403).</string>
+    <string name="err_http_404">Recurso no encontrado (404).</string>
+    <string name="err_http_405">Método no permitido (405).</string>
+    <string name="err_http_408">Tiempo de espera agotado (408).</string>
+    <string name="err_http_422">Datos inválidos (422).</string>
+    <string name="err_http_429">Demasiadas peticiones (429). Inténtalo más tarde.</string>
+    <string name="err_http_5xx">Servidor no disponible (%1$d).</string>
+    <string name="err_http_generic">Error HTTP (%1$d).</string>
+    <string name="err_unknown">Error desconocido.</string>
+</resources>

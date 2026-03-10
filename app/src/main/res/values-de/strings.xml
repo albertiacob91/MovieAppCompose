@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Movie App</string>
+
+    <string name="title_home">Movie App</string>
+    <string name="title_favorites">Favoriten</string>
+    <string name="title_recents">Zuletzt gesucht</string>
+    <string name="title_releases">Kinostarts</string>
+    <string name="title_details">Details</string>
+
+    <string name="nav_home">Startseite</string>
+    <string name="nav_releases">Kinostarts</string>
+    <string name="nav_favorites">Favoriten</string>
+
+    <string name="cd_home">Startseite</string>
+    <string name="cd_releases">Kinostarts</string>
+    <string name="cd_favorites">Favoriten</string>
+    <string name="cd_back">Zurück</string>
+    <string name="cd_search">Suchen</string>
+    <string name="cd_clear_text">Text löschen</string>
+    <string name="cd_close_search">Suche schließen</string>
+    <string name="cd_recent_search">Letzte Suche</string>
+    <string name="cd_movie_poster">Filmposter</string>
+    <string name="cd_prev">Zurück</string>
+    <string name="cd_next">Weiter</string>
+
+    <string name="search_placeholder">Suchen…</string>
+
+    <string name="dialog_clear_history_title">Verlauf löschen</string>
+    <string name="dialog_clear_history_message">Möchtest du wirklich alle letzten Suchanfragen löschen?</string>
+    <string name="dialog_clear">Löschen</string>
+    <string name="dialog_cancel">Abbrechen</string>
+
+    <string name="recents_empty_title">Noch keine Suchen</string>
+    <string name="recents_empty_subtitle">Tippe auf die Lupe und gib etwas ein.</string>
+
+    <string name="section_cast">Hauptbesetzung</string>
+    <string name="section_synopsis">Handlung</string>
+    <string name="placeholder_no_poster">Kein\nPoster</string>
+
+    <string name="timeago_just_now">soeben</string>
+    <plurals name="timeago_minutes">
+        <item quantity="one">vor %d Minute</item>
+        <item quantity="other">vor %d Minuten</item>
+    </plurals>
+    <plurals name="timeago_hours">
+        <item quantity="one">vor %d Stunde</item>
+        <item quantity="other">vor %d Stunden</item>
+    </plurals>
+    <string name="timeago_yesterday">gestern</string>
+    <plurals name="timeago_days">
+        <item quantity="one">vor %d Tag</item>
+        <item quantity="other">vor %d Tagen</item>
+    </plurals>
+    <plurals name="timeago_weeks">
+        <item quantity="one">vor %d Woche</item>
+        <item quantity="other">vor %d Wochen</item>
+    </plurals>
+
+    <!-- Fehlertexte (optional) -->
+    <string name="err_network_unavailable">Keine Verbindung. Bitte Netzwerk prüfen und erneut versuchen.</string>
+    <string name="err_timeout">Die Anfrage hat zu lange gedauert. Bitte erneut versuchen.</string>
+    <string name="err_ssl">Sichere (SSL) Verbindung konnte nicht hergestellt werden.</string>
+    <string name="err_serialization">Fehler beim Verarbeiten der Serverantwort.</string>
+    <string name="err_http_400">Fehlerhafte Anfrage (400).</string>
+    <string name="err_http_401">Nicht autorisiert (401). API-Schlüssel prüfen.</string>
+    <string name="err_http_403">Zugriff verweigert (403).</string>
+    <string name="err_http_404">Ressource nicht gefunden (404).</string>
+    <string name="err_http_405">Methode nicht erlaubt (405).</string>
+    <string name="err_http_408">Zeitüberschreitung (408).</string>
+    <string name="err_http_422">Ungültige Daten (422).</string>
+    <string name="err_http_429">Zu viele Anfragen (429). Bitte später erneut versuchen.</string>
+    <string name="err_http_5xx">Server nicht verfügbar (%1$d).</string>
+    <string name="err_http_generic">HTTP-Fehler (%1$d).</string>
+    <string name="err_unknown">Unbekannter Fehler.</string>
+</resources>
